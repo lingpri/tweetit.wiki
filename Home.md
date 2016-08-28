@@ -7,6 +7,8 @@ Welcome to the tweetit wiki!
 - Install node js
 - Assumes that you are running this program in a Windows Machine.
 
+# About 
+
 simple Twitter Bots written in Node.js
 
 Bot.js - Auto-replies with a friendly image, when someone follows you.
